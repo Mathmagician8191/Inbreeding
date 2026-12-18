@@ -1,0 +1,11 @@
+path, polygon {
+  stroke: white !important;
+}
+
+.man>ellipse {
+  stroke: red;
+}
+
+.woman>ellipse {
+  stroke: green;
+}

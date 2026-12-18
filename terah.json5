@@ -1,0 +1,164 @@
+[
+  {
+    name: "Terah",
+    gender: "M",
+  },
+  {
+    name: "Abraham",
+    gender: "M",
+    father: "Terah",
+  },
+  {
+    name: "Sarah",
+    gender: "F",
+    father: "Terah",
+  },
+  {
+    name: "Nahor",
+    gender: "M",
+    father: "Terah",
+  },
+  {
+    name: "Haran",
+    gender: "M",
+    father: "Terah",
+  },
+  {
+    name: "Milkah",
+    gender: "F",
+    father: "Haran",
+  },
+  {
+    name: "Bethuel",
+    gender: "M",
+    father: "Nahor",
+    mother: "Milkah",
+  },
+  {
+    name: "Bethuel's wife",
+    gender: "F",
+  },
+  {
+    name: "Lot",
+    gender: "M",
+    father: "Haran",
+  },
+  {
+    name: "Lot's wife",
+    gender: "F",
+  },
+  {
+    name: "Lot's older daughter",
+    gender: "F",
+    father: "Lot",
+    mother: "Lot's wife",
+  },
+  {
+    name: "Lot's younger daughter",
+    gender: "F",
+    father: "Lot",
+    mother: "Lot's wife",
+  },
+  {
+    name: "Moab",
+    gender: "M",
+    father: "Lot",
+    mother: "Lot's older daughter",
+  },
+  {
+    name: "Ben-Ammi",
+    gender: "M",
+    father: "Lot",
+    mother: "Lot's younger daughter",
+  },
+  {
+    name: "Hagar",
+    gender: "F",
+  },
+  {
+    name: "Ishmael",
+    gender: "M",
+    father: "Abraham",
+    mother: "Hagar",
+  },
+  {
+    name: "Mahalath",
+    gender: "F",
+    father: "Ishmael",
+  },
+  {
+    name: "Isaac",
+    gender: "M",
+    father: "Abraham",
+    mother: "Sarah",
+  },
+  {
+    name: "Rebekah",
+    gender: "F",
+    father: "Bethuel",
+    mother: "Bethuel's wife",
+  },
+  {
+    name: "Laban",
+    gender: "M",
+    father: "Bethuel",
+    mother: "Bethuel's wife",
+  },
+  {
+    name: "Laban's wife",
+    gender: "F",
+  },
+  {
+    name: "Esau",
+    gender: "M",
+    father: "Isaac",
+    mother: "Rebekah",
+  },
+  {
+    name: "Esau's child",
+    gender: "M",
+    father: "Esau",
+    mother: "Mahalath",
+  },
+  {
+    name: "Jacob",
+    gender: "M",
+    father: "Isaac",
+    mother: "Rebekah",
+  },
+  {
+    name: "Leah",
+    gender: "F",
+    father: "Laban",
+    mother: "Laban's wife",
+  },
+  {
+    name: "Rachel",
+    gender: "F",
+    father: "Laban",
+    mother: "Laban's wife",
+  },
+  {
+    name: "Reuben",
+    gender: "M",
+    father: "Jacob",
+    mother: "Leah",
+  },
+  {
+    name: "Dinah",
+    gender: "F",
+    father: "Jacob",
+    mother: "Leah",
+  },
+  {
+    name: "Joseph",
+    gender: "M",
+    father: "Jacob",
+    mother: "Rachel",
+  },
+  {
+    name: "Manasseh",
+    gender: "M",
+    father: "Joseph",
+  },
+]

@@ -1,0 +1,90 @@
+[
+  {
+    name: "A",
+    gender: "M",
+  },
+  {
+    name: "a",
+    gender: "F",
+  },
+  {
+    name: "B",
+    gender: "M",
+    father: "A",
+    mother: "a",
+  },
+  {
+    name: "C",
+    gender: "M",
+    father: "A",
+    mother: "a",
+  },
+  {
+    name: "d",
+    gender: "F",
+    father: "A",
+    mother: "a",
+  },
+  {
+    name: "c",
+    gender: "F",
+  },
+  {
+    name: "D",
+    gender: "M",
+  },
+  {
+    name: "e",
+    gender: "F",
+    father: "B",
+    // mother: "b",
+  },
+  {
+    name: "E",
+    gender: "M",
+    father: "D",
+    mother: "d",
+  },
+  {
+    name: "F",
+    gender: "M",
+    father: "D",
+    mother: "d",
+  },
+  {
+    name: "g",
+    gender: "F",
+    father: "D",
+    mother: "d",
+  },
+  {
+    name: "f",
+    gender: "F",
+    father: "C",
+    mother: "c",
+  },
+  {
+    name: "G",
+    gender: "M",
+    father: "C",
+    mother: "c",
+  },
+  {
+    name: "E's children",
+    gender: "M",
+    father: "E",
+    mother: "e",
+  },
+  {
+    name: "F's children",
+    gender: "M",
+    father: "F",
+    mother: "f",
+  },
+  {
+    name: "G's children",
+    gender: "M",
+    father: "G",
+    mother: "g",
+  },
+]
