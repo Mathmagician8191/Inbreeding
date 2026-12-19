@@ -1,0 +1,198 @@
+[
+  {
+    name: "Balbo Baggins",
+    gender: "M",
+  },
+  {
+    name: "Berylla Boffin",
+    gender: "F",
+  },
+  {
+    name: "Mungo Baggins",
+    gender: "M",
+    father: "Balbo Baggins",
+    mother: "Berylla Boffin",
+  },
+  {
+    name: "Ponto Baggins",
+    gender: "M",
+    father: "Balbo Baggins",
+    mother: "Berylla Boffin",
+  },
+  {
+    name: "Largo Baggins",
+    gender: "M",
+    father: "Balbo Baggins",
+    mother: "Berylla Boffin",
+  },
+  {
+    name: "Laura Grubb",
+    gender: "F",
+  },
+  {
+    name: "Bungo Baggins",
+    gender: "M",
+    father: "Mungo Baggins",
+    mother: "Laura Grubb",
+  },
+  {
+    name: "Longo Baggins",
+    gender: "M",
+    father: "Mungo Baggins",
+    mother: "Laura Grubb",
+  },
+  {
+    name: "Otho Sackville-Baggins",
+    gender: "M",
+    father: "Longo Baggins",
+    mother: "Camellia Sackville",
+  },
+  {
+    name: "Lotho Sackville-Baggins",
+    gender: "M",
+    father: "Otho Sackville-Baggins",
+    mother: "Lobelia Bracegirdle",
+  },
+  {
+    name: "Rosa Baggins",
+    gender: "F",
+    father: "Ponto Baggins",
+    mother: "Mimosa Bunce",
+  },
+  {
+    name: "Fosco Baggins",
+    gender: "M",
+    father: "Largo Baggins",
+    mother: "Tanta Hornblower",
+  },
+  {
+    name: "Drogo Baggins",
+    gender: "M",
+    father: "Fosco Baggins",
+    mother: "Ruby Bolger",
+  },
+  {
+    name: "The Old Took",
+    gender: "M",
+  },
+  {
+    name: "Adamanta Chubb",
+    gender: "F",
+  },
+  {
+    name: "Hildigrim Took",
+    gender: "M",
+    father: "The Old Took",
+    mother: "Adamanta Chubb",
+  },
+  {
+    name: "Belladonna Took",
+    gender: "F",
+    father: "The Old Took",
+    mother: "Adamanta Chubb",
+  },
+  {
+    name: "Mirabella Took",
+    gender: "F",
+    father: "The Old Took",
+    mother: "Adamanta Chubb",
+  },
+  {
+    name: "Bilbo Baggins",
+    gender: "M",
+    father: "Bungo Baggins",
+    mother: "Belladonna Took",
+  },
+  {
+    name: "Gorbadoc Brandybuck",
+    gender: "M",
+  },
+  {
+    name: "Primula Brandybuck",
+    gender: "F",
+    father: "Gorbadoc Brandybuck",
+    mother: "Mirabella Took",
+  },
+  {
+    name: "Rorimac Brandybuck",
+    gender: "M",
+    father: "Gorbadoc Brandybuck",
+    mother: "Mirabella Took",
+  },
+  {
+    name: "Saradoc Brandybuck",
+    gender: "M",
+    father: "Rorimac Brandybuck",
+    mother: "Menegilda Goold",
+  },
+  {
+    name: "Frodo Baggins",
+    gender: "M",
+    father: "Drogo Baggins",
+    mother: "Primula Brandybuck",
+  },
+  {
+    name: "Adalgrim Took",
+    gender: "M",
+    father: "Hildigrim Took",
+    mother: "Rosa Baggins",
+  },
+  {
+    name: "Adalgrim Took's wife",
+    gender: "F",
+  },
+  {
+    name: "Paladin II Took",
+    gender: "M",
+    father: "Adalgrim Took",
+    mother: "Adalgrim Took's wife",
+  },
+  {
+    name: "Esmerelda Took",
+    gender: "F",
+    father: "Adalgrim Took",
+    mother: "Adalgrim Took's wife",
+  },
+  {
+    name: "Meriadoc Brandybuck",
+    gender: "M",
+    father: "Saradoc Brandybuck",
+    mother: "Esmerelda Took",
+  },
+  {
+    name: "Eglantine Banks",
+    gender: "F",
+  },
+  {
+    name: "Peregrine Took",
+    gender: "M",
+    father: "Paladin II Took",
+    mother: "Eglantine Banks",
+  },
+  {
+    name: "Faramir Took",
+    gender: "M",
+    father: "Peregrine Took",
+    mother: "Diamond of Long Cleeve",
+  },
+  {
+    name: "Holman Greenhand",
+    gender: "M",
+  },
+  {
+    name: "Holman Greenhand's wife",
+    gender: "F",
+  },
+  {
+    name: "Rowan Greenhand",
+    gender: "M",
+    father: "Holman Greenhand",
+    mother: "Holman Greenhand's wife",
+  },
+  {
+    name: "Rose Greenhand",
+    gender: "F",
+    father: "Holman Greenhand",
+    mother: "Holman Greenhand's wife",
+  },
+]

@@ -64,7 +64,7 @@ for i, person in enumerate(data):
         father = people[father_name]
         father_index = father["index"]
         if father["gender"] != MALE:
-          print(f"Invalid father gender {gender}")
+          print(f"Invalid father gender {gender} for {father_name}")
         father_genome = father["genome"]
       else: 
         print(f"Invalid father {father_name}")
@@ -78,7 +78,7 @@ for i, person in enumerate(data):
         mother = people[mother_name]
         mother_index = mother["index"]
         if mother["gender"] != FEMALE:
-          print(f"Invalid mother gender {gender}")
+          print(f"Invalid mother gender {gender} for {mother_name}")
         mother_genome = mother["genome"]
       else:
         print(f"Invalid mother {mother_name}")

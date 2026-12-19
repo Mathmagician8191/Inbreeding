@@ -160,6 +160,12 @@
     mother: "Joanna",
   },
   {
+    name: "Catherine of Austria",
+    gender: "F",
+    father: "Phillip I",
+    mother: "Joanna",
+  },
+  {
     name: "Ferdinand, Duke of Viseu",
     gender: "M",
     father: "Edward, King of Portugal",
@@ -202,10 +208,28 @@
     mother: "Maria of Aragon",
   },
   {
+    name: "John III of Portugal",
+    gender: "M",
+    father: "Manuel I of Portugal",
+    mother: "Maria of Aragon",
+  },
+  {
+    name: "Maria Manuela",
+    gender: "F",
+    father: "John III of Portugal",
+    mother: "Catherine of Austria",
+  },
+  {
     name: "Phillip II",
     gender: "M",
     father: "Charles V",
     mother: "Isabella of Portugal",
+  },
+  {
+    name: "Carlos, Prince of Asturias",
+    gender: "M",
+    father: "Phillip II",
+    mother: "Maria Manuela",
   },
   {
     name: "Mary I's hypothetical child",
