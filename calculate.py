@@ -1,50 +1,50 @@
 import json
-import pyjson5
-from random import choice
-from sys import argv
 from time import perf_counter
+from shared_data import MALE, FEMALE, GENDERS, family, data
 
-MALE = "M"
-FEMALE = "F"
-GENDERS = [MALE, FEMALE]
+def track_ancestors(person):
+  paths = [(person,)]
+  tiers = {}
+  tier = 0
+  while len(paths) > 0:
+    tiers[tier] = paths
+    tier += 1
+    new_paths = []
+    for path in paths:
+      target = path[-1]
+      data = people[target]
+      father = data["father"]
+      mother = data["mother"]
+      if father:
+        new_paths.append(path + (father,))
+      if mother:
+        new_paths.append(path + (mother,))
+    paths = new_paths
+  return tiers
 
-GENOME_SIZE = 500000
+def inbreeding_coefficient(father, mother):
+  father_tiers = track_ancestors(father)
+  mother_tiers = track_ancestors(mother)
+  inbreeding = 0
+  for father_tier, father_paths in father_tiers.items():
+    for mother_tier, mother_paths in mother_tiers.items():
+      for father_path in father_paths:
+        for mother_path in mother_paths:
+          if father_path[-1] == mother_path[-1]:
+            unique_people = len(set(father_path + mother_path))
+            valid = unique_people == len(father_path) + len(mother_path) - 1
+            if valid:
+              ancestor_inbreeding = people[father_path[-1]]["inbreeding"]
+              inbreeding += 0.5 ** unique_people * (1 + ancestor_inbreeding)
+  return inbreeding
 
 start = perf_counter()
-
-def generate_genome(heterozygous=False):
-  global genome_index
-  if heterozygous:
-    data = (genome_index, genome_index + 1)
-    genome_index += 2
-  else:
-    data = (genome_index,)
-    genome_index += 1
-  return [data for x in range(GENOME_SIZE)]
-
-def breed(father, mother):
-  genome = []
-  inbreeding = 0
-  for i in range(GENOME_SIZE):
-    father_gene = choice(father[i])
-    mother_gene = choice(mother[i])
-    if father_gene == mother_gene:
-      inbreeding += 1
-    genome.append((father_gene, mother_gene))
-  return genome, inbreeding / GENOME_SIZE
-
-family = argv[1] if len(argv) > 1 else input("Family: ")
-
-with open(f"{family}.json5") as file:
-  data = pyjson5.load(file)
 
 people = {}
 
 redundant = {}
 
 individuals = {}
-
-genome_index = 0
 
 for i, person in enumerate(data):
   name = person["name"]
@@ -54,6 +54,8 @@ for i, person in enumerate(data):
     print(f"Invalid gender {gender} for {name}")
   mother_index = None
   father_index = None
+  father_name = None
+  mother_name = None
   inbreeding = 0
   if "father" in person or "mother" in person:
     if "father" in person:
@@ -65,11 +67,9 @@ for i, person in enumerate(data):
         father_index = father["index"]
         if father["gender"] != MALE:
           print(f"Invalid father gender {gender} for {father_name}")
-        father_genome = father["genome"]
       else: 
         print(f"Invalid father {father_name}")
-        father_genome = generate_genome()
-    else: father_genome = generate_genome()
+        father_name = None
     if "mother" in person:
       mother_name = person["mother"]
       if mother_name in redundant:
@@ -79,21 +79,23 @@ for i, person in enumerate(data):
         mother_index = mother["index"]
         if mother["gender"] != FEMALE:
           print(f"Invalid mother gender {gender} for {mother_name}")
-        mother_genome = mother["genome"]
       else:
         print(f"Invalid mother {mother_name}")
-        mother_genome = generate_genome()
-    else: mother_genome = generate_genome()
-    genome, inbreeding = breed(father_genome, mother_genome)
-    if inbreeding == 0:
-      redundant[name] = 1
+        mother_name = None
+    redundant[name] = 1
   else:
     redundant[name] = 0
-    genome = generate_genome(True)
+  if father_index and mother_index:
+    inbreeding = inbreeding_coefficient(father_name, mother_name)
+    if inbreeding > 0:
+      del redundant[name]
+  else: inbreeding = 0
   person = {
     "gender" : gender,
-    "genome" : genome,
+    "father" : father_name,
+    "mother" : mother_name,
     "index" : i,
+    "inbreeding" : inbreeding,
   }
   people[name] = person
   individual = {
@@ -110,6 +112,10 @@ print(f"{perf_counter() - start:.2f}s")
 redundant = [name for name, count in redundant.items() if count <= 1]
 if len(redundant) > 0:
   print("Redundant: " + "; ".join(redundant))
+
+# sort the dictionary
+inbred = sorted(individuals.items(), key=lambda i: i[1]["inbreeding"], reverse=True)
+individuals = dict(inbred)
 
 with open(f"{family}.json", "w") as file:
   json.dump(individuals, file, indent=2)

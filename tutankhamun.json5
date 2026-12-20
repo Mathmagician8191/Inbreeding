@@ -156,8 +156,19 @@
     mother: "Neferure",
   },
   {
+    name: "Amenhotep II",
+    gender: "M",
+    father: "Thutmose III",
+  },
+  {
+    name: "Thutmose IV",
+    gender: "M",
+    father: "Amenhotep II",
+  },
+  {
     name: "Amenhotep III",
     gender: "M",
+    father: "Thutmose IV",
   },
   {
     name: "Tiye",

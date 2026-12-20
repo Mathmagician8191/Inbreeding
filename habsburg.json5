@@ -119,9 +119,26 @@
     // mother: "Catherine of Lancaster",
   },
   {
+    name: "Beatriz Pereira de Alvim",
+    gender: "F",
+  },
+  {
+    name: "Fernando I",
+    gender: "M",
+    father: "Afonso I",
+    mother: "Beatriz Pereira de Alvim",
+  },
+  {
+    name: "Fernando II",
+    gender: "M",
+    father: "Fernando I",
+    // mother: "Joana de Castro",
+  },
+  {
     name: "Isabel of Barcelos",
     gender: "F",
     father: "Afonso I",
+    mother: "Beatriz Pereira de Alvim",
   },
   {
     name: "Isabella of Portugal, Queen of Castile",
@@ -184,6 +201,51 @@
     mother: "Beatrice of Portugal",
   },
   {
+    name: "Isabel of Viseu",
+    gender: "F",
+    father: "Ferdinand, Duke of Viseu",
+    mother: "Beatrice of Portugal",
+  },
+  {
+    name: "Jaime, Duke of Braganza",
+    gender: "M",
+    father: "Fernando II",
+    mother: "Isabel of Viseu",
+  },
+  {
+    name: "Leonor Perez",
+    gender: "F",
+  },
+  {
+    name: "Teodosio I, Duke of Braganza",
+    gender: "M",
+    father: "Jaime, Duke of Braganza",
+    mother: "Leonor Perez",
+  },
+  {
+    name: "Isabel of Braganza",
+    gender: "F",
+    father: "Jaime, Duke of Braganza",
+    mother: "Leonor Perez",
+  },
+  {
+    name: "Dinis of Braganza",
+    gender: "M",
+    father: "Fernando II",
+    mother: "Isabel of Viseu",
+  },
+  {
+    name: "Isabel of Lencastre",
+    gender: "F",
+    father: "Dinis of Braganza",
+  },
+  {
+    name: "Joao I, Duke of Braganza",
+    gender: "M",
+    father: "Teodosio I, Duke of Braganza",
+    mother: "Isabel of Lencastre",
+  },
+  {
     name: "Maria of Aragon",
     gender: "F",
     father: "Ferdinand II",
@@ -212,6 +274,24 @@
     gender: "M",
     father: "Manuel I of Portugal",
     mother: "Maria of Aragon",
+  },
+  {
+    name: "Duarte, Duke of Guimaraes",
+    gender: "M",
+    father: "Manuel I of Portugal",
+    mother: "Maria of Aragon",
+  },
+  {
+    name: "Catherine of Portugal",
+    gender: "F",
+    father: "Duarte, Duke of Guimaraes",
+    mother: "Isabel of Braganza",
+  },
+  {
+    name: "Teodosio II, Duke of Braganza",
+    gender: "M",
+    father: "Joao I, Duke of Braganza",
+    mother: "Catherine of Portugal",
   },
   {
     name: "Maria Manuela",

@@ -137,9 +137,32 @@
     mother: "Margaret Beaufort"
   },
   {
+    name: "Elizabeth Woodville",
+    gender: "F",
+  },
+  {
     name: "Elizabeth of York",
     gender: "F",
     father: "Edward IV",
+    mother: "Elizabeth Woodville"
+  },
+  {
+    name: "Thomas Grey",
+    gender: "M",
+    // father: "Sir John Grey",
+    mother: "Elizabeth Woodville"
+  },
+  {
+    name: "Thomas Grey II",
+    gender: "M",
+    father: "Thomas Grey",
+    // mother: "Cecily Bonville"
+  },
+  {
+    name: "Henry Grey",
+    gender: "M",
+    father: "Thomas Grey II",
+    // mother: "Margaret Wotton"
   },
   {
     name: "Henry VIII",
@@ -152,6 +175,24 @@
     gender: "F",
     father: "Henry VII",
     mother: "Elizabeth of York",
+  },
+  {
+    name: "Mary Tudor",
+    gender: "F",
+    father: "Henry VII",
+    mother: "Elizabeth of York",
+  },
+  {
+    name: "Frances Brandon",
+    gender: "F",
+    // father: "Charles Brandon",
+    mother: "Mary Tudor",
+  },
+  {
+    name: "Lady Jane Grey",
+    gender: "F",
+    father: "Henry Grey",
+    mother: "Frances Brandon",
   },
   {
     name: "James V",
