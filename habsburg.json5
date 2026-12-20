@@ -579,8 +579,8 @@
     mother: "Anne of Austria",
   },
   {
-    name: "Louis of France",
-    gender: "F",
+    name: "Louis, Grand Dauphin",
+    gender: "M",
     father: "Louis XIV",
     mother: "Maria Theresa of Spain",
   },
@@ -629,6 +629,18 @@
     mother: "Elisabeth Amalie",
   },
   {
+    name: "Maria Sophia of Neuberg",
+    gender: "F",
+    father: "Philip William",
+    mother: "Elisabeth Amalie",
+  },
+  {
+    name: "Dorothea Sophie of Neuberg",
+    gender: "F",
+    father: "Philip William",
+    mother: "Elisabeth Amalie",
+  },
+  {
     name: "Eleonore of Neuberg",
     gender: "F",
     father: "Philip William",
@@ -637,6 +649,12 @@
   {
     name: "Joseph I",
     gender: "M",
+    father: "Leopold I",
+    mother: "Eleonore of Neuberg",
+  },
+  {
+    name: "Maria Anna of Austria",
+    gender: "F",
     father: "Leopold I",
     mother: "Eleonore of Neuberg",
   },
@@ -651,5 +669,93 @@
     gender: "F",
     father: "Charles II",
     mother: "Maria Anna of Neuberg",
+  },
+  {
+    name: "Juan Alonso",
+    gender: "M",
+  },
+  {
+    name: "Ana de Aragon",
+    gender: "F",
+  },
+  {
+    name: "Ana de Guzman",
+    gender: "F",
+    father: "Juan Alonso",
+    mother: "Ana de Aragon",
+  },
+  {
+    name: "Leonor de Guzman",
+    gender: "F",
+    father: "Juan Alonso",
+    mother: "Ana de Aragon",
+  },
+  {
+    name: "Juan de Velasco",
+    gender: "M",
+    mother: "Ana de Guzman",
+  },
+  {
+    name: "Maria Tellez",
+    gender: "F",
+    mother: "Leonor de Guzman",
+  },
+  {
+    name: "Ana de Velasco",
+    gender: "F",
+    father: "Juan de Velasco",
+    mother: "Maria Tellez",
+  },
+  {
+    name: "Joao IV",
+    gender: "M",
+    father: "Teodosio II, Duke of Braganza",
+    mother: "Ana de Velasco",
+  },
+  {
+    name: "Pedro II",
+    gender: "M",
+    father: "Joao IV",
+  },
+  {
+    name: "Joao V",
+    gender: "M",
+    father: "Pedro II",
+    mother: "Maria Sophia of Neuberg",
+  },
+  {
+    name: "Pedro III",
+    gender: "M",
+    father: "Joao V",
+    mother: "Maria Anna of Austria",
+  },
+  {
+    name: "Jose I",
+    gender: "M",
+    father: "Joao V",
+    mother: "Maria Anna of Austria",
+  },
+  {
+    name: "Maria Anna Victoria",
+    gender: "F",
+    father: "Ferdinand of Bavaria",
+    mother: "Henrietta of Savoy",
+  },
+  {
+    name: "Philip V",
+    gender: "M",
+    father: "Louis, Grand Dauphin",
+    mother: "Maria Anna Victoria",
+  },
+  {
+    name: "Elisabeth Farnese",
+    gender: "F",
+    mother: "Dorothea Sophie of Neuberg",
+  },
+  {
+    name: "Mariana Victoria of Spain",
+    gender: "F",
+    father: "Philip V",
+    mother: "Elisabeth Farnese",
   },
 ]
