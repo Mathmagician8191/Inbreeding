@@ -718,25 +718,25 @@
     mother: "Maria Anna of Spain",
   },
   {
-    name: "Henry IV",
+    name: "Henry IV of France",
     gender: "M",
   },
   {
     name: "Elisabeth of France",
     gender: "F",
-    father: "Henry IV",
+    father: "Henry IV of France",
     mother: "Marie de' Medici",
   },
   {
     name: "Christine of France",
     gender: "F",
-    father: "Henry IV",
+    father: "Henry IV of France",
     mother: "Marie de' Medici",
   },
   {
     name: "Henrietta Maria of France",
     gender: "F",
-    father: "Henry IV",
+    father: "Henry IV of France",
     mother: "Marie de' Medici",
   },
   {
@@ -750,6 +750,12 @@
     gender: "M",
     // father: "Charles Emmanuel I",
     mother: "Catalina Micaela",
+  },
+  {
+    name: "Charles Emmanuel II",
+    gender: "M",
+    father: "Victor Amadeus I",
+    mother: "Christine of France",
   },
   {
     name: "Henrietta of Savoy",
@@ -807,7 +813,7 @@
   {
     name: "Louis XIII",
     gender: "M",
-    father: "Henry IV",
+    father: "Henry IV of France",
     mother: "Marie de' Medici",
   },
   {
@@ -842,6 +848,12 @@
   },
   {
     name: "Marie Louise of Orleans",
+    gender: "F",
+    father: "Philippe I",
+    mother: "Henrietta of England",
+  },
+  {
+    name: "Anne Marie d'Orleans",
     gender: "F",
     father: "Philippe I",
     mother: "Henrietta of England",
@@ -998,9 +1010,44 @@
     mother: "Maria Anna Victoria",
   },
   {
+    name: "Louis, Duke of Burgundy",
+    gender: "M",
+    father: "Louis, Grand Dauphin",
+    mother: "Maria Anna Victoria",
+  },
+  {
+    name: "Marie Adelaide",
+    gender: "F",
+    father: "Charles Emmanuel II",
+    mother: "Anne Marie d'Orleans",
+  },
+  {
+    name: "Louis XV",
+    gender: "M",
+    father: "Louis, Duke of Burgundy",
+    mother: "Marie Adelaide",
+  },
+  {
+    name: "Louise-Elisabeth of France",
+    gender: "F",
+    father: "Louis XV",
+  },
+  {
     name: "Elisabeth Farnese",
     gender: "F",
     mother: "Dorothea Sophie of Neuberg",
+  },
+  {
+    name: "Charles III",
+    gender: "M",
+    father: "Philip V",
+    mother: "Elisabeth Farnese",
+  },
+  {
+    name: "Philip, Duke of Parma",
+    gender: "M",
+    father: "Philip V",
+    mother: "Elisabeth Farnese",
   },
   {
     name: "Mariana Victoria of Spain",
@@ -1037,5 +1084,81 @@
     gender: "F",
     father: "Jose I",
     mother: "Mariana Victoria of Spain",
+  },
+  {
+    name: "Jose, Prince of Brazil's hypothetical child",
+    gender: "M",
+    father: "Jose, Prince of Brazil",
+    mother: "Infanta Benedita",
+  },
+  {
+    name: "Maria Josepha of Austria",
+    gender: "F",
+    father: "Joseph I",
+  },
+  {
+    name: "Maria Amalia of Saxony",
+    gender: "F",
+    mother: "Maria Josepha of Austria",
+  },
+  {
+    name: "Charles IV",
+    gender: "M",
+    father: "Charles III",
+    mother: "Maria Amalia of Saxony",
+  },
+  {
+    name: "Antonio Pascual",
+    gender: "M",
+    father: "Charles III",
+    mother: "Maria Amalia of Saxony",
+  },
+  {
+    name: "Gabriel of Spain",
+    gender: "M",
+    father: "Charles III",
+    mother: "Maria Amalia of Saxony",
+  },
+  {
+    name: "Maria Luisa of Parma",
+    gender: "F",
+    father: "Philip, Duke of Parma",
+    mother: "Louise-Elisabeth of France",
+  },
+  {
+    name: "Carlos Maria Isidro",
+    gender: "M",
+    father: "Charles IV",
+    mother: "Maria Luisa of Parma",
+  },
+  {
+    name: "Carlota Joaquina of Spain",
+    gender: "F",
+    father: "Charles IV",
+    mother: "Maria Luisa of Parma",
+  },
+  {
+    name: "Maria Teresa of Braganza",
+    gender: "F",
+    father: "Joao VI",
+    mother: "Carlota Joaquina of Spain",
+  },
+  {
+    name: "Carlos Maria Isidro's hypothetical child",
+    gender: "M",
+    father: "Carlos Maria Isidro",
+    mother: "Maria Teresa of Braganza",
+  },
+  {
+    name: "Pedro Carlos",
+    gender: "M",
+    father: "Gabriel of Spain",
+    mother: "Mariana Vitoria",
+  },
+  {
+    name: "Sebastiao of Spain and Portugal",
+    gender: "M",
+    father: "Pedro Carlos",
+    mother: "Maria Teresa of Braganza",
   },
 ]

@@ -3,8 +3,11 @@ from time import perf_counter
 from shared_data import MALE, FEMALE, GENDERS, family, data
 
 inbreeding_cache = {}
+ancestor_cache = {}
 
 def track_ancestors(person):
+  if person in ancestor_cache:
+    return ancestor_cache[person]
   paths = [(person,)]
   tiers = {}
   tier = 0
@@ -22,6 +25,7 @@ def track_ancestors(person):
       if mother:
         new_paths.append(path + (mother,))
     paths = new_paths
+  ancestor_cache[person] = tiers
   return tiers
 
 def inbreeding_coefficient(father, mother):
