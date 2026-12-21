@@ -1142,6 +1142,17 @@
     mother: "Maria Carolina of Austria",
   },
   {
+    name: "Maria Amalia of Naples and Sicily",
+    gender: "F",
+    father: "Ferdinand I of the Two Sicilies",
+    mother: "Maria Carolina of Austria",
+  },
+  {
+    name: "Prince Antoine",
+    gender: "M",
+    mother: "Maria Amalia of Naples and Sicily",
+  },
+  {
     name: "Maria Luisa of Parma",
     gender: "F",
     father: "Philip, Duke of Parma",
@@ -1178,6 +1189,18 @@
     mother: "Maria Luisa of Parma",
   },
   {
+    name: "Ferdinand II of the Two Sicilies",
+    gender: "M",
+    father: "Francis I of the Two Sicilies",
+    mother: "Maria Isabel of Spain",
+  },
+  {
+    name: "Prince Gaetan",
+    gender: "M",
+    father: "Ferdinand II of the Two Sicilies",
+    // mother: "Maria Theresa of Austria",
+  },
+  {
     name: "Luisa Carlotta of the Two Sicilies",
     gender: "F",
     father: "Francis I of the Two Sicilies",
@@ -1188,6 +1211,17 @@
     gender: "M",
     father: "Francisco de Paula",
     mother: "Luisa Carlotta of the Two Sicilies",
+  },
+  {
+    name: "Infanta Amalia",
+    gender: "F",
+    father: "Francisco de Paula",
+    mother: "Luisa Carlotta of the Two Sicilies",
+  },
+  {
+    name: "Ludwig Ferdinand",
+    gender: "M",
+    mother: "Infanta Amalia",
   },
   {
     name: "Maria Christina of the Two Sicilies",
@@ -1202,10 +1236,52 @@
     mother: "Maria Christina of the Two Sicilies",
   },
   {
-    name: "Alfonso XII",
+    name: "Infanta Luisa",
+    gender: "F",
+    father: "Ferdinand VII",
+    mother: "Maria Christina of the Two Sicilies",
+  },
+  {
+    name: "Infanta Antonio",
     gender: "M",
-    father: "Francisco de Asis", // Alledged not to be the father of any of his wife's children
+    father: "Prince Antoine",
+    mother: "Infanta Luisa",
+  },
+  {
+    name: "Infanta Isabel",
+    gender: "F",
+    father: "Francisco de Asis", // Alleged not to be the father of any of his wife's children
     mother: "Isabella II",
+  },
+  {
+    name: "Infanta Maria",
+    gender: "F",
+    father: "Francisco de Asis", // Alleged not to be the father of any of his wife's children
+    mother: "Isabella II",
+  },
+  {
+    name: "Prince Ferdinand",
+    gender: "F",
+    father: "Ludwig Ferdinand",
+    mother: "Infanta Maria",
+  },
+  {
+    name: "Infanta Eulalia",
+    gender: "F",
+    father: "Francisco de Asis", // Alleged not to be the father of any of his wife's children
+    mother: "Isabella II",
+  },
+  {
+    name: "Infanta Alfonso",
+    gender: "M",
+    father: "Infanta Antonio",
+    mother: "Infanta Eulalia",
+  },
+  {
+    name: "Prince Gaetan's hypothetical child",
+    gender: "M",
+    father: "Prince Gaetan",
+    mother: "Infanta Isabel",
   },
   {
     name: "Maria Teresa of Braganza",

@@ -31,6 +31,79 @@ def track_ancestors(person):
   ancestor_cache[person] = tiers
   return tiers
 
+def suffix(number: int) -> str:
+  if number//10 == 1:
+    return "th"
+  digit = number % 10
+  if digit == 1:
+    return "st"
+  elif digit == 2:
+    return "nd"
+  elif digit == 3:
+    return "rd"
+  else: return "th"
+
+counts_dict = {
+  0.5: "half ",
+  1: "",
+  2: "double ",
+  3: "triple ",
+  4: "quadruple ",
+}
+
+def counts(number: int) -> str:
+  if number in counts_dict:
+    return counts_dict[number]
+  else:
+    if int(number) == number:
+      number = int(number)
+    return f"{number}x "
+
+quantity_dict = {
+  1: "once",
+  2: "twice",
+  3: "thrice",
+}
+
+def quantity(number: int) -> str:
+  if number in quantity_dict:
+    return quantity_dict[number]
+  else:
+    return f"{number}x"
+
+def relationship(father_path_len: int, mother_path_len: int):
+  match father_path_len, mother_path_len:
+    case 0, 0:
+      return "self"
+    case 0, mother:
+      if mother == 1:
+        return "father/daughter"
+      else:
+        greats = "great-" * (mother - 2)
+        return f"{greats}grandfather/{greats}granddaughter"
+    case father, 0:
+      if father == 1:
+        return "mother/son"
+      else:
+        greats = "great-" * (fdther - 2)
+        return f"{greats}grandmother/{greats}grandson"
+    case 1, 1:
+      return "sibling"
+    case 1, mother:
+      if mother == 2:
+        return "uncle/niece"
+    case father, 1:
+      if father == 2:
+        return "aunt/nephew"
+    case _:
+      degree = min(father_path_len, mother_path_len) - 1
+      end = suffix(degree)
+      removal = abs(father_path_len - mother_path_len)
+      if removal == 0:
+        return f"{degree}{end} cousins"
+      else:
+        return f"{degree}{end} cousins {quantity(removal)} removed"
+
 def inbreeding_coefficient(father, mother):
   parents = (father, mother)
   if parents in inbreeding_cache:
@@ -38,6 +111,7 @@ def inbreeding_coefficient(father, mother):
   father_tiers = track_ancestors(father)
   mother_tiers = track_ancestors(mother)
   inbreeding = 0
+  relations = {}
   for ancestor, father_paths in father_tiers.items():
     for ancestor2, mother_paths in mother_tiers.items():
       if ancestor == ancestor2:
@@ -45,11 +119,19 @@ def inbreeding_coefficient(father, mother):
           for mother_path in mother_paths:
             valid = father_path.isdisjoint(mother_path)
             if valid:
-              unique_people = len(father_path) + len(mother_path) + 1
+              father_path_len = len(father_path)
+              mother_path_len = len(mother_path)
+              relation_weight = 1 if father_path_len == 0 or mother_path_len == 0 else 0.5
+              relation_name = (father_path_len, mother_path_len)
+              if relation_name not in relations:
+                relations[relation_name] = 0
+              relations[relation_name] += relation_weight
+              unique_people = father_path_len + mother_path_len + 1
               ancestor_inbreeding = individuals[ancestor]["inbreeding"]
               inbreeding += 0.5 ** unique_people * (1 + ancestor_inbreeding)
-  inbreeding_cache[parents] = inbreeding
-  return inbreeding
+  relations = [f"{counts(count)}{relationship(*relation)}" for relation, count in relations.items()]
+  inbreeding_cache[parents] = inbreeding, relations
+  return inbreeding, relations
 
 start = perf_counter()
 
@@ -97,7 +179,7 @@ for i, person in enumerate(data):
   else:
     redundant[name] = 0
   if father_index and mother_index:
-    inbreeding = inbreeding_coefficient(father_index, mother_index)
+    inbreeding, relations = inbreeding_coefficient(father_index, mother_index)
     if inbreeding > 0:
       del redundant[name]
   else: inbreeding = 0
@@ -113,6 +195,8 @@ for i, person in enumerate(data):
     "mother" : mother_index,
     "inbreeding" : inbreeding,
   }
+  if inbreeding > 0:
+    individual["relations"] = relations
   individuals[i + 1] = individual
 
 print(f"{perf_counter() - start:.2f}s")
