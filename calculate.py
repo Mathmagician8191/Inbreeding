@@ -2,6 +2,8 @@ import json
 from time import perf_counter
 from shared_data import MALE, FEMALE, GENDERS, family, data
 
+inbreeding_cache = {}
+
 def track_ancestors(person):
   paths = [(person,)]
   tiers = {}
@@ -23,6 +25,9 @@ def track_ancestors(person):
   return tiers
 
 def inbreeding_coefficient(father, mother):
+  parents = (father, mother)
+  if parents in inbreeding_cache:
+    return inbreeding_cache[parents]
   father_tiers = track_ancestors(father)
   mother_tiers = track_ancestors(mother)
   inbreeding = 0
@@ -36,6 +41,7 @@ def inbreeding_coefficient(father, mother):
             if valid:
               ancestor_inbreeding = people[father_path[-1]]["inbreeding"]
               inbreeding += 0.5 ** unique_people * (1 + ancestor_inbreeding)
+  inbreeding_cache[parents] = inbreeding
   return inbreeding
 
 start = perf_counter()

@@ -231,6 +231,8 @@
   {
     name: "Philippa of Lancaster",
     gender: "F",
+    father: "John of Gaunt",
+    mother: "Blanche of Lancaster",
   },
   {
     name: "John of Portugal",
@@ -1005,5 +1007,35 @@
     gender: "F",
     father: "Philip V",
     mother: "Elisabeth Farnese",
+  },
+  {
+    name: "Maria I of Portugal",
+    gender: "F",
+    father: "Jose I",
+    mother: "Mariana Victoria of Spain",
+  },
+  {
+    name: "Joao VI",
+    gender: "M",
+    father: "Pedro III",
+    mother: "Maria I of Portugal",
+  },
+  {
+    name: "Jose, Prince of Brazil",
+    gender: "M",
+    father: "Pedro III",
+    mother: "Maria I of Portugal",
+  },
+  {
+    name: "Mariana Vitoria",
+    gender: "F",
+    father: "Pedro III",
+    mother: "Maria I of Portugal",
+  },
+  {
+    name: "Infanta Benedita",
+    gender: "F",
+    father: "Jose I",
+    mother: "Mariana Victoria of Spain",
   },
 ]
