@@ -10,10 +10,11 @@ def track_ancestors(person):
     return ancestor_cache[person]
   paths = [(person,)]
   tiers = {}
-  tier = 0
   while len(paths) > 0:
-    tiers[tier] = paths
-    tier += 1
+    for path in paths:
+      ancestor = path[-1]
+      if ancestor not in tiers: tiers[ancestor] = []
+      tiers[ancestor].append(path)
     new_paths = []
     for path in paths:
       target = path[-1]
@@ -35,11 +36,11 @@ def inbreeding_coefficient(father, mother):
   father_tiers = track_ancestors(father)
   mother_tiers = track_ancestors(mother)
   inbreeding = 0
-  for father_tier, father_paths in father_tiers.items():
-    for mother_tier, mother_paths in mother_tiers.items():
-      for father_path in father_paths:
-        for mother_path in mother_paths:
-          if father_path[-1] == mother_path[-1]:
+  for ancestor, father_paths in father_tiers.items():
+    for ancestor2, mother_paths in mother_tiers.items():
+      if ancestor == ancestor2:
+        for father_path in father_paths:
+          for mother_path in mother_paths:
             unique_people = len(set(father_path + mother_path))
             valid = unique_people == len(father_path) + len(mother_path) - 1
             if valid:

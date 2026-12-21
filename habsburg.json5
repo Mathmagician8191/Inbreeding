@@ -927,6 +927,16 @@
     mother: "Eleonore of Neuberg",
   },
   {
+    name: "HRE Maria Theresa",
+    gender: "F",
+    father: "Charles VI",
+  },
+  {
+    name: "Maria Carolina of Austria",
+    gender: "F",
+    mother: "HRE Maria Theresa",
+  },
+  {
     name: "Maria Anna of Neuberg's hypothetical children",
     gender: "F",
     father: "Charles II",
@@ -1120,6 +1130,18 @@
     mother: "Maria Amalia of Saxony",
   },
   {
+    name: "Ferdinand I of the Two Sicilies",
+    gender: "M",
+    father: "Charles III",
+    mother: "Maria Amalia of Saxony",
+  },
+  {
+    name: "Francis I of the Two Sicilies",
+    gender: "M",
+    father: "Ferdinand I of the Two Sicilies",
+    mother: "Maria Carolina of Austria",
+  },
+  {
     name: "Maria Luisa of Parma",
     gender: "F",
     father: "Philip, Duke of Parma",
@@ -1132,10 +1154,58 @@
     mother: "Maria Luisa of Parma",
   },
   {
+    name: "Ferdinand VII",
+    gender: "M",
+    father: "Charles IV",
+    mother: "Maria Luisa of Parma",
+  },
+  {
+    name: "Francisco de Paula",
+    gender: "M",
+    father: "Charles IV",
+    mother: "Maria Luisa of Parma",
+  },
+  {
     name: "Carlota Joaquina of Spain",
     gender: "F",
     father: "Charles IV",
     mother: "Maria Luisa of Parma",
+  },
+  {
+    name: "Maria Isabel of Spain",
+    gender: "F",
+    father: "Charles IV",
+    mother: "Maria Luisa of Parma",
+  },
+  {
+    name: "Luisa Carlotta of the Two Sicilies",
+    gender: "F",
+    father: "Francis I of the Two Sicilies",
+    mother: "Maria Isabel of Spain",
+  },
+  {
+    name: "Francisco de Asis",
+    gender: "M",
+    father: "Francisco de Paula",
+    mother: "Luisa Carlotta of the Two Sicilies",
+  },
+  {
+    name: "Maria Christina of the Two Sicilies",
+    gender: "F",
+    father: "Francis I of the Two Sicilies",
+    mother: "Maria Isabel of Spain",
+  },
+  {
+    name: "Isabella II",
+    gender: "F",
+    father: "Ferdinand VII",
+    mother: "Maria Christina of the Two Sicilies",
+  },
+  {
+    name: "Alfonso XII",
+    gender: "M",
+    father: "Francisco de Asis", // Alledged not to be the father of any of his wife's children
+    mother: "Isabella II",
   },
   {
     name: "Maria Teresa of Braganza",
