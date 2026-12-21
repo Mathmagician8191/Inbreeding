@@ -17,7 +17,7 @@ def track_ancestors(person):
     new_paths = []
     for path in paths:
       target = path[-1]
-      data = people[target]
+      data = individuals[target]
       father = data["father"]
       mother = data["mother"]
       if father:
@@ -43,7 +43,7 @@ def inbreeding_coefficient(father, mother):
             unique_people = len(set(father_path + mother_path))
             valid = unique_people == len(father_path) + len(mother_path) - 1
             if valid:
-              ancestor_inbreeding = people[father_path[-1]]["inbreeding"]
+              ancestor_inbreeding = individuals[father_path[-1]]["inbreeding"]
               inbreeding += 0.5 ** unique_people * (1 + ancestor_inbreeding)
   inbreeding_cache[parents] = inbreeding
   return inbreeding
@@ -79,7 +79,6 @@ for i, person in enumerate(data):
           print(f"Invalid father gender {father["gender"]} for {father_name}")
       else: 
         print(f"Invalid father {father_name}")
-        father_name = None
     if "mother" in person:
       mother_name = person["mother"]
       if mother_name in redundant:
@@ -91,21 +90,17 @@ for i, person in enumerate(data):
           print(f"Invalid mother gender {mother["gender"]} for {mother_name}")
       else:
         print(f"Invalid mother {mother_name}")
-        mother_name = None
     redundant[name] = 1
   else:
     redundant[name] = 0
   if father_index and mother_index:
-    inbreeding = inbreeding_coefficient(father_name, mother_name)
+    inbreeding = inbreeding_coefficient(father_index, mother_index)
     if inbreeding > 0:
       del redundant[name]
   else: inbreeding = 0
   person = {
     "gender" : gender,
-    "father" : father_name,
-    "mother" : mother_name,
-    "index" : i,
-    "inbreeding" : inbreeding,
+    "index" : i + 1,
   }
   people[name] = person
   individual = {
@@ -115,7 +110,7 @@ for i, person in enumerate(data):
     "mother" : mother_index,
     "inbreeding" : inbreeding,
   }
-  individuals[i] = individual
+  individuals[i + 1] = individual
 
 print(f"{perf_counter() - start:.2f}s")
 

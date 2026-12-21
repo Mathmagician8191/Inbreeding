@@ -12,6 +12,7 @@ with open(file2) as file:
 assert set(data1) == set(data2), "Trying to compare different family trees"
 
 max_error = 0
+max_error_person = None
 total_error = 0
 inbred = 0
 
@@ -27,9 +28,11 @@ for key, item1 in data1.items():
     assert item2["inbreeding"] > 0
     error = abs(item1["inbreeding"] - item2["inbreeding"])
     total_error += error
-    max_error = max(max_error, error)
+    if error > max_error:
+      max_error = error
+      max_error_person = item1["name"]
     inbred += 1
 
-print(f"Maximum error: {max_error}")
+print(f"Maximum error: {max_error} for {max_error_person}")
 print(f"Average error: {total_error / inbred}")
 print(f"{inbred} inbred individuals")
