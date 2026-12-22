@@ -113,6 +113,9 @@ def inbreeding_coefficient(father, mother):
   inbreeding = 0
   relations = {}
   for ancestor, father_paths in father_tiers.items():
+    # for the path to be disjoint, it must pass through 2 of the ancestor's children
+    if individuals[ancestor]["children"] < 2:
+      continue
     for ancestor2, mother_paths in mother_tiers.items():
       if ancestor == ancestor2:
         for father_path in father_paths:
@@ -160,6 +163,7 @@ for i, person in enumerate(data):
       if father_name in people:
         father = people[father_name]
         father_index = father["index"]
+        individuals[father_index]["children"] += 1
         if father["gender"] != MALE:
           print(f"Invalid father gender {father["gender"]} for {father_name}")
       else: 
@@ -171,6 +175,7 @@ for i, person in enumerate(data):
       if mother_name in people:
         mother = people[mother_name]
         mother_index = mother["index"]
+        individuals[mother_index]["children"] += 1
         if mother["gender"] != FEMALE:
           print(f"Invalid mother gender {mother["gender"]} for {mother_name}")
       else:
@@ -194,6 +199,7 @@ for i, person in enumerate(data):
     "father" : father_index,
     "mother" : mother_index,
     "inbreeding" : inbreeding,
+    "children" : 0,
   }
   if inbreeding > 0:
     individual["relations"] = relations
