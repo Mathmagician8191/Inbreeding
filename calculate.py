@@ -211,6 +211,9 @@ redundant = [name for name, count in redundant.items() if count <= 1]
 if len(redundant) > 0:
   print("Redundant: " + "; ".join(redundant))
 
+for individual in individuals.values():
+  del individual["children"]
+
 # sort the dictionary
 inbred = sorted(individuals.items(), key=lambda i: i[1]["inbreeding"], reverse=True)
 individuals = dict(inbred)

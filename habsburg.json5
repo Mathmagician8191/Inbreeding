@@ -26,10 +26,112 @@
     // mother: "Eleanor of Castile",
   },
   {
+    name: "Louis IX",
+    gender: "M",
+  },
+  {
+    name: "Margaret of Provence",
+    gender: "F",
+  },
+  {
+    name: "Philip III of France",
+    gender: "M",
+    father: "Louis IX",
+    mother: "Margaret of Provence",
+  },
+  {
+    name: "Robert, Count of Clermont",
+    gender: "M",
+    father: "Louis IX",
+    mother: "Margaret of Provence",
+  },
+  {
+    name: "Louis I, Duke of Bourbon",
+    gender: "M",
+    father: "Robert, Count of Clermont",
+  },
+  {
+    name: "Peter I, Duke of Bourbon",
+    gender: "M",
+    father: "Louis I, Duke of Bourbon",
+  },
+  {
+    name: "Agnes of France",
+    gender: "F",
+    father: "Louis IX",
+    mother: "Margaret of Provence",
+  },
+  {
+    name: "Margaret of Burgundy",
+    gender: "F",
+    mother: "Agnes of France",
+  },
+  {
+    name: "Isabella of Aragon",
+    gender: "F",
+  },
+  {
+    name: "Philip IV of France",
+    gender: "M",
+    father: "Philip III of France",
+    mother: "Isabella of Aragon",
+  },
+  {
+    name: "Charles, Count of Valois",
+    gender: "M",
+    father: "Philip III of France",
+    mother: "Isabella of Aragon",
+  },
+  {
+    name: "Louis, Count of Evreux",
+    gender: "M",
+    father: "Philip III of France",
+    // mother: "Marie of Brabant",
+  },
+  {
+    name: "Philip III of Navarre",
+    gender: "M",
+    father: "Louis, Count of Evreux",
+  },
+  {
+    name: "Joan I of Navarre",
+    gender: "F",
+  },
+  {
+    name: "Louis X",
+    gender: "M",
+    father: "Philip IV of France",
+    mother: "Joan I of Navarre",
+  },
+  {
+    name: "Joan II of Navarre",
+    gender: "F",
+    father: "Louis X",
+    mother: "Margaret of Burgundy",
+  },
+  {
+    name: "Charles II of Navarre",
+    gender: "M",
+    father: "Philip III of Navarre",
+    mother: "Joan II of Navarre",
+  },
+  {
+    name: "Blanche of Navarre",
+    gender: "F",
+    father: "Philip III of Navarre",
+    mother: "Joan II of Navarre",
+  },
+  {
+    name: "Isabella of France",
+    gender: "F",
+    father: "Philip IV of France",
+    mother: "Joan I of Navarre",
+  },
+  {
     name: "Edward III",
     gender: "M",
     father: "Edward II",
-    // mother: "Isabella of France",
+    mother: "Isabella of France",
   },
   {
     name: "Philippa of Hainault",
@@ -225,8 +327,13 @@
     mother: "Mary, Queen of Scots",
   },
   {
-    name: "John I",
+    name: "Peter I of Portugal",
     gender: "M",
+  },
+  {
+    name: "John I of Portugal",
+    gender: "M",
+    father: "Peter I of Portugal",
   },
   {
     name: "Philippa of Lancaster",
@@ -237,52 +344,92 @@
   {
     name: "John of Portugal",
     gender: "M",
-    father: "John I",
+    father: "John I of Portugal",
     mother: "Philippa of Lancaster"
   },
   {
     name: "Isabella of Portugal, Duchess of Burgundy",
     gender: "F",
-    father: "John I",
+    father: "John I of Portugal",
     mother: "Philippa of Lancaster"
   },
   {
     name: "Edward, King of Portugal",
     gender: "M",
-    father: "John I",
+    father: "John I of Portugal",
     mother: "Philippa of Lancaster"
   },
   {
     name: "Afonso I",
     gender: "M",
-    father: "John I",
+    father: "John I of Portugal",
   },
   {
-    name: "John I of Castille",
+    name: "Alfonso XI of Castile",
     gender: "M",
   },
   {
-    name: "Eleanor of Aragon, Queen of Castille",
+    name: "Eleanor de Guzman",
+    gender: "F",
+  },
+  {
+    name: "Henry II of Castile",
+    gender: "M",
+    father: "Alfonso XI of Castile",
+    mother: "Eleanor de Guzman",
+  },
+  {
+    name: "Sancho, Count of Alburquerque",
+    gender: "M",
+    father: "Alfonso XI of Castile",
+    mother: "Eleanor de Guzman",
+  },
+  {
+    name: "Fadrique Alfonso",
+    gender: "M",
+    father: "Alfonso XI of Castile",
+    mother: "Eleanor de Guzman",
+  },
+  {
+    name: "John I of Castile",
+    gender: "M",
+    father: "Henry II of Castile",
+  },
+  {
+    name: "Eleanor of Aragon, Queen of Castile",
     gender: "F",
   },
   {
     name: "Ferdinand I of Aragon",
     gender: "M",
-    father: "John I of Castille",
-    mother: "Eleanor of Aragon, Queen of Castille",
+    father: "John I of Castile",
+    mother: "Eleanor of Aragon, Queen of Castile",
   },
   {
-    name: "Henry III of Castille",
+    name: "Henry III of Castile",
     gender: "M",
-    father: "John I of Castille",
-    mother: "Eleanor of Aragon, Queen of Castille",
+    father: "John I of Castile",
+    mother: "Eleanor of Aragon, Queen of Castile",
+  },
+  {
+    name: "Beatrice of Portugal, Countess of Alburquerque",
+    gender: "F",
+    father: "Peter I of Portugal",
   },
   {
     name: "Eleanor of Alburquerque",
     gender: "F",
+    father: "Sancho, Count of Alburquerque",
+    mother: "Beatrice of Portugal, Countess of Alburquerque",
   },
   {
     name: "Eleanor of Aragon, Queen of Portugal",
+    gender: "F",
+    father: "Ferdinand I of Aragon",
+    mother: "Eleanor of Alburquerque",
+  },
+  {
+    name: "Maria of Aragon, Queen of Castile",
     gender: "F",
     father: "Ferdinand I of Aragon",
     mother: "Eleanor of Alburquerque",
@@ -310,9 +457,107 @@
     mother: "Leonor of Portugal",
   },
   {
+    name: "Philip VI of France",
+    gender: "M",
+    father: "Charles, Count of Valois",
+  },
+  {
+    name: "Isabella of Valois",
+    gender: "F",
+    father: "Charles, Count of Valois",
+  },
+  {
+    name: "Joanna of Bourbon",
+    gender: "F",
+    father: "Peter I, Duke of Bourbon",
+    mother: "Isabella of Valois",
+  },
+  {
+    name: "John II of France",
+    gender: "M",
+    father: "Philip VI of France",
+  },
+  {
+    name: "Bonne of Luxembourg",
+    gender: "F",
+  },
+  {
+    name: "Charles V of France",
+    gender: "M",
+    father: "John II of France",
+    mother: "Bonne of Luxembourg",
+  },
+  {
+    name: "Louis I of Anjou",
+    gender: "M",
+    father: "John II of France",
+    mother: "Bonne of Luxembourg",
+  },
+  {
+    name: "Louis II of Anjou",
+    gender: "M",
+    father: "Louis I of Anjou",
+  },
+  {
+    name: "Marie of Anjou",
+    gender: "F",
+    father: "Louis II of Anjou",
+  },
+  {
+    name: "Charles VI of France",
+    gender: "M",
+    father: "Charles V of France",
+    mother: "Joanna of Bourbon",
+  },
+  {
+    name: "Charles VII of France",
+    gender: "M",
+    father: "Charles VI of France",
+  },
+  {
+    name: "Louis XI",
+    gender: "M",
+    father: "Charles VII of France",
+    mother: "Marie of Anjou",
+  },
+  {
+    name: "Joan of France",
+    gender: "F",
+    father: "Philip VI of France",
+    mother: "Blanche of Navarre",
+  },
+  {
+    name: "Phillip the Bold",
+    gender: "M",
+    father: "John II of France",
+    mother: "Bonne of Luxembourg",
+  },
+  {
+    name: "Joan of Valois",
+    gender: "F",
+    father: "John II of France",
+    mother: "Bonne of Luxembourg",
+  },
+  {
+    name: "Charles III of Navarre",
+    gender: "M",
+    father: "Charles II of Navarre",
+    mother: "Joan of Valois",
+  },
+  {
+    name: "John the Fearless",
+    gender: "M",
+    father: "Phillip the Bold",
+  },
+  {
+    name: "Phillip the Good",
+    gender: "M",
+    father: "John the Fearless",
+  },
+  {
     name: "Charles the Bold",
     gender: "M",
-    // father: "Phillip the Good",
+    father: "Phillip the Good",
     mother: "Isabella of Portugal, Duchess of Burgundy",
   },
   {
@@ -334,10 +579,25 @@
     mother: "Eleanor of Alburquerque"
   },
   {
+    name: "Alonso Enriquez",
+    gender: "M",
+    father: "Fadrique Alfonso",
+  },
+  {
+    name: "Fadrique Enriquez",
+    gender: "M",
+    father: "Alonso Enriquez",
+  },
+  {
+    name: "Juana Enriquez",
+    gender: "F",
+    father: "Fadrique Enriquez",
+  },
+  {
     name: "Ferdinand II",
     gender: "M",
     father: "John II of Aragon",
-    // mother: "Juana Enriquez",
+    mother: "Juana Enriquez",
   },
   {
     name: "Catherine of Lancaster",
@@ -345,9 +605,9 @@
     father: "John of Gaunt",
   },
   {
-    name: "John II of Castille",
+    name: "John II of Castile",
     gender: "M",
-    father: "Henry III of Castille",
+    father: "Henry III of Castile",
     mother: "Catherine of Lancaster",
   },
   {
@@ -381,7 +641,7 @@
   {
     name: "Isabella I",
     gender: "F",
-    father: "John II of Castille",
+    father: "John II of Castile",
     mother: "Isabella of Portugal, Queen of Castile",
   },
   {
@@ -418,7 +678,7 @@
     name: "Ferdinand, Duke of Viseu",
     gender: "M",
     father: "Edward, King of Portugal",
-    mother: "Eleanor of Aragon, Queen of Castille",
+    mother: "Eleanor of Aragon, Queen of Castile",
   },
   {
     name: "Beatrice of Portugal",
@@ -478,7 +738,7 @@
     mother: "Isabel of Lencastre",
   },
   {
-    name: "Maria of Aragon",
+    name: "Maria of Aragon, Queen of Portugal",
     gender: "F",
     father: "Ferdinand II",
     mother: "Isabella I",
@@ -499,19 +759,19 @@
     name: "Isabella of Portugal",
     gender: "F",
     father: "Manuel I of Portugal",
-    mother: "Maria of Aragon",
+    mother: "Maria of Aragon, Queen of Portugal",
   },
   {
     name: "John III of Portugal",
     gender: "M",
     father: "Manuel I of Portugal",
-    mother: "Maria of Aragon",
+    mother: "Maria of Aragon, Queen of Portugal",
   },
   {
     name: "Duarte, Duke of Guimaraes",
     gender: "M",
     father: "Manuel I of Portugal",
-    mother: "Maria of Aragon",
+    mother: "Maria of Aragon, Queen of Portugal",
   },
   {
     name: "Catherine of Portugal",
@@ -797,6 +1057,7 @@
     name: "Maria Theresa of Spain",
     gender: "F",
     father: "Phillip IV",
+    mother: "Elisabeth of France",
   },
   {
     name: "Maria Antonia of Austria",
