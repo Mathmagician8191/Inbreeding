@@ -1,0 +1,94 @@
+[
+  {
+    name: "Nicholas Roosevelt",
+    gender: "M",
+  },
+  {
+    name: "Heyltie Jans Kunst",
+    gender: "F",
+  },
+  {
+    name: "Jacobus Roosevelt",
+    gender: "M",
+    father: "Nicholas Roosevelt",
+    mother: "Heyltie Jans Kunst",
+  },
+  {
+    name: "Isaac Roosevelt",
+    gender: "M",
+    father: "Jacobus Roosevelt",
+  },
+  {
+    name: "Jacobus James Roosevelt III",
+    gender: "M",
+    father: "Isaac Roosevelt",
+  },
+  {
+    name: "Isaac Daniel Roosevelt",
+    gender: "M",
+    father: "Jacobus James Roosevelt III",
+  },
+  {
+    name: "James Roosevelt I",
+    gender: "M",
+    father: "Isaac Daniel Roosevelt",
+  },
+  {
+    name: "Franklin Roosevelt",
+    gender: "M",
+    father: "James Roosevelt I",
+  },
+  {
+    name: "Johannes Roosevelt",
+    gender: "M",
+    father: "Nicholas Roosevelt",
+    mother: "Heyltie Jans Kunst",
+  },
+  {
+    name: "Jacobus James Roosevelt",
+    gender: "M",
+    father: "Johannes Roosevelt",
+  },
+  {
+    name: "James Jacobus Roosevelt",
+    gender: "M",
+    father: "Jacobus James Roosevelt",
+  },
+  {
+    name: "Cornelius Roosevelt",
+    gender: "M",
+    father: "James Jacobus Roosevelt",
+  },
+  {
+    name: "Theodore Roosevelt Sr",
+    gender: "M",
+    father: "Cornelius Roosevelt",
+  },
+  {
+    name: "Martha Bulloch",
+    gender: "F",
+  },
+  {
+    name: "Theodore Roosevelt",
+    gender: "M",
+    father: "Theodore Roosevelt Sr",
+    mother: "Martha Bulloch",
+  },
+  {
+    name: "Elliott Roosevelt",
+    gender: "F",
+    father: "Theodore Roosevelt Sr",
+    mother: "Martha Bulloch",
+  },
+  {
+    name: "Eleanor Roosevelt",
+    gender: "F",
+    mother: "Elliott Roosevelt",
+  },
+  {
+    name: "Franklin Roosevelt Jr",
+    gender: "M",
+    father: "Franklin Roosevelt",
+    mother: "Eleanor Roosevelt",
+  },
+]

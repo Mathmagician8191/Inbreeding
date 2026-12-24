@@ -1,7 +1,65 @@
 [
   {
+    name: "John, King of England",
+    gender: "M",
+  },
+  {
+    name: "Robert de Beaumont",
+    gender: "M",
+  },
+  {
+    name: "Amice de Gael",
+    gender: "F",
+  },
+  {
+    name: "Robert de Beaumont II",
+    gender: "M",
+    father: "Robert de Beaumont",
+    mother: "Amice de Gael",
+  },
+  {
+    name: "Hawise of Leicester",
+    gender: "F",
+    father: "Robert de Beaumont",
+    mother: "Amice de Gael",
+  },
+  {
+    name: "Amice, Countess of Rochefort",
+    gender: "F",
+    father: "Robert de Beaumont II",
+  },
+  {
+    name: "Simon de Montfort",
+    gender: "M",
+    mother: "Amice, Countess of Rochefort",
+  },
+  {
+    name: "Simon de Montfort II",
+    gender: "M",
+    father: "Simon de Montfort",
+  },
+  {
+    name: "Isabella of Angouleme",
+    gender: "F",
+    mother: "Hawise of Leicester",
+  },
+  {
     name: "Henry III",
     gender: "M",
+    father: "John, King of England",
+    mother: "Isabella of Angouleme",
+  },
+  {
+    name: "Eleanor of England",
+    gender: "F",
+    father: "John, King of England",
+    mother: "Isabella of Angouleme",
+  },
+  {
+    name: "Henry de Montfort",
+    gender: "M",
+    father: "Simon de Montfort II",
+    mother: "Eleanor of England",
   },
   {
     name: "Eleanor of Provence",
@@ -60,10 +118,40 @@
     // mother: "Blanche of Artois",
   },
   {
+    name: "Maud Chaworth",
+    gender: "F",
+  },
+  {
     name: "Henry of Grosmont",
     gender: "M",
     father: "Henry of Lancaster",
-    // mother: "Maud Chaworth",
+    mother: "Maud Chaworth",
+  },
+  {
+    name: "Eleanor of Lancaster",
+    gender: "F",
+    father: "Henry of Lancaster",
+    mother: "Maud Chaworth",
+  },
+  {
+    name: "Richard Fitzalan IV",
+    gender: "M",
+    mother: "Eleanor of Lancaster",
+  },
+  {
+    name: "Joan de Beauchamp",
+    gender: "F",
+    father: "Richard Fitzalan IV",
+  },
+  {
+    name: "Richard Beauchamp",
+    gender: "M",
+    mother: "Joan de Beauchamp",
+  },
+  {
+    name: "Elizabeth Beauchamp",
+    gender: "F",
+    father: "Richard Beauchamp",
   },
   {
     name: "Blanche of Lancaster",
@@ -72,10 +160,31 @@
     // mother: "Isabel of Beaumont",
   },
   {
+    name: "Katherine Swynford",
+    gender: "F",
+  },
+  {
     name: "John Beaufort",
     gender: "M",
     father: "John of Gaunt",
-    // mother: "Katherine Swynford",
+    mother: "Katherine Swynford",
+  },
+  {
+    name: "Joan Beaufort",
+    gender: "F",
+    father: "John of Gaunt",
+    mother: "Katherine Swynford",
+  },
+  {
+    name: "Edward Neville",
+    gender: "M",
+    mother: "Joan Beaufort",
+  },
+  {
+    name: "George Nevill",
+    gender: "M",
+    father: "Edward Neville",
+    mother: "Elizabeth Beauchamp",
   },
   {
     name: "John Beaufort II",
@@ -87,7 +196,6 @@
     name: "Margaret Beaufort",
     gender: "F",
     father: "John Beaufort II",
-    // mother: "Margaret Beauchamp",
   },
   {
     name: "Henry IV of England",
@@ -190,6 +298,12 @@
   },
   {
     name: "Lady Jane Grey",
+    gender: "F",
+    father: "Henry Grey",
+    mother: "Frances Brandon",
+  },
+  {
+    name: "Lady Katherine Grey",
     gender: "F",
     father: "Henry Grey",
     mother: "Frances Brandon",

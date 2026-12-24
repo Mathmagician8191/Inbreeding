@@ -20,10 +20,20 @@
     mother: "Eleanor of Provence",
   },
   {
+    name: "Eleanor of Castile",
+    gender: "F",
+  },
+  {
     name: "Edward II",
     gender: "M",
     father: "Edward I",
-    // mother: "Eleanor of Castile",
+    mother: "Eleanor of Castile",
+  },
+  {
+    name: "Margaret of England",
+    gender: "F",
+    father: "Edward I",
+    mother: "Eleanor of Castile",
   },
   {
     name: "Louis IX",
@@ -51,9 +61,35 @@
     father: "Robert, Count of Clermont",
   },
   {
+    name: "Mary of Avesnes",
+    gender: "F",
+  },
+  {
     name: "Peter I, Duke of Bourbon",
     gender: "M",
     father: "Louis I, Duke of Bourbon",
+    mother: "Mary of Avesnes",
+  },
+  {
+    name: "James I of La Marche",
+    gender: "M",
+    father: "Louis I, Duke of Bourbon",
+    mother: "Mary of Avesnes",
+  },
+  {
+    name: "John I of La Marche",
+    gender: "M",
+    father: "James I of La Marche",
+  },
+  {
+    name: "Charlotte of Bourbon, Queen of Cyprus",
+    gender: "F",
+    father: "John I of La Marche",
+  },
+  {
+    name: "Anne of Cyprus",
+    gender: "F",
+    mother: "Charlotte of Bourbon, Queen of Cyprus",
   },
   {
     name: "Agnes of France",
@@ -62,8 +98,13 @@
     mother: "Margaret of Provence",
   },
   {
+    name: "Robert II of Burgundy",
+    gender: "M",
+  },
+  {
     name: "Margaret of Burgundy",
     gender: "F",
+    father: "Robert II of Burgundy",
     mother: "Agnes of France",
   },
   {
@@ -83,15 +124,43 @@
     mother: "Isabella of Aragon",
   },
   {
-    name: "Louis, Count of Evreux",
+    name: "Louis of Evreux",
     gender: "M",
     father: "Philip III of France",
     // mother: "Marie of Brabant",
   },
   {
+    name: "Margaret of Artois",
+    gender: "F",
+  },
+  {
     name: "Philip III of Navarre",
     gender: "M",
-    father: "Louis, Count of Evreux",
+    father: "Louis of Evreux",
+    mother: "Margaret of Artois",
+  },
+  {
+    name: "Marie of Evreux",
+    gender: "F",
+    father: "Louis of Evreux",
+    mother: "Margaret of Artois",
+  },
+  {
+    name: "Joan of Evreux",
+    gender: "F",
+    father: "Louis of Evreux",
+    mother: "Margaret of Artois",
+  },
+  {
+    name: "John III of Brabant",
+    gender: "M",
+    mother: "Margaret of England",
+  },
+  {
+    name: "Margaret of Brabant",
+    gender: "F",
+    father: "John III of Brabant",
+    mother: "Marie of Evreux",
   },
   {
     name: "Joan I of Navarre",
@@ -102,6 +171,40 @@
     gender: "M",
     father: "Philip IV of France",
     mother: "Joan I of Navarre",
+  },
+  {
+    name: "Philip V of France",
+    gender: "M",
+    father: "Philip IV of France",
+    mother: "Joan I of Navarre",
+  },
+  {
+    name: "Charles IV of France",
+    gender: "M",
+    father: "Philip IV of France",
+    mother: "Joan I of Navarre",
+  },
+  {
+    name: "Blanche of France",
+    gender: "F",
+    father: "Charles IV of France",
+    mother: "Joan of Evreux",
+  },
+  {
+    name: "Margaret I of Burgundy",
+    gender: "F",
+    father: "Philip V of France",
+  },
+  {
+    name: "Louis II of Flanders",
+    gender: "M",
+    mother: "Margaret I of Burgundy",
+  },
+  {
+    name: "Margaret III of Flanders",
+    gender: "F",
+    father: "Louis II of Flanders",
+    mother: "Margaret of Brabant",
   },
   {
     name: "Joan II of Navarre",
@@ -180,10 +283,20 @@
     // mother: "Katherine Swynford",
   },
   {
+    name: "Margaret Holland",
+    gender: "F",
+  },
+  {
     name: "John Beaufort II",
     gender: "M",
     father: "John Beaufort",
-    // mother: "Margaret Holland",
+    mother: "Margaret Holland",
+  },
+  {
+    name: "Joan Beaufort",
+    gender: "F",
+    father: "John Beaufort",
+    mother: "Margaret Holland",
   },
   {
     name: "Margaret Beaufort",
@@ -279,6 +392,12 @@
     mother: "Elizabeth of York",
   },
   {
+    name: "Margaret Douglas",
+    gender: "F",
+    // father: "Archibald Douglas",
+    mother: "Margaret Tudor",
+  },
+  {
     name: "Mary Tudor",
     gender: "F",
     father: "Henry VII",
@@ -295,36 +414,6 @@
     gender: "F",
     father: "Henry Grey",
     mother: "Frances Brandon",
-  },
-  {
-    name: "James V",
-    gender: "M",
-    // father: "James IV",
-    mother: "Margaret Tudor",
-  },
-  {
-    name: "Margaret Douglas",
-    gender: "F",
-    // father: "Archibald Douglas",
-    mother: "Margaret Tudor",
-  },
-  {
-    name: "Mary, Queen of Scots",
-    gender: "F",
-    father: "James V",
-    // mother: "Mary of Guise",
-  },
-  {
-    name: "Henry Stuart, Lord Darnley",
-    gender: "M",
-    // father: "Matthew Stewart",
-    mother: "Margaret Douglas",
-  },
-  {
-    name: "James VI",
-    gender: "M",
-    father: "Henry Stuart, Lord Darnley",
-    mother: "Mary, Queen of Scots",
   },
   {
     name: "Peter I of Portugal",
@@ -391,9 +480,20 @@
     mother: "Eleanor de Guzman",
   },
   {
+    name: "Juana Manuel",
+    gender: "F",
+  },
+  {
     name: "John I of Castile",
     gender: "M",
     father: "Henry II of Castile",
+    mother: "Juana Manuel",
+  },
+  {
+    name: "Eleanor of Castile, Queen of Navarre",
+    gender: "F",
+    father: "Henry II of Castile",
+    mother: "Juana Manuel",
   },
   {
     name: "Eleanor of Aragon, Queen of Castile",
@@ -467,15 +567,50 @@
     father: "Charles, Count of Valois",
   },
   {
+    name: "Louis II, Duke of Bourbon",
+    gender: "M",
+    father: "Peter I, Duke of Bourbon",
+    mother: "Isabella of Valois"
+  },
+  {
+    name: "John I, Duke of Bourbon",
+    gender: "M",
+    father: "Louis II, Duke of Bourbon",
+  },
+  {
+    name: "Charles I, Duke of Bourbon",
+    gender: "M",
+    father: "John I, Duke of Bourbon",
+  },
+  {
     name: "Joanna of Bourbon",
     gender: "F",
     father: "Peter I, Duke of Bourbon",
     mother: "Isabella of Valois",
   },
   {
+    name: "Joan the Lame",
+    gender: "F",
+    father: "Robert II of Burgundy",
+    mother: "Agnes of France",
+  },
+  {
     name: "John II of France",
     gender: "M",
     father: "Philip VI of France",
+    mother: "Joan the Lame",
+  },
+  {
+    name: "Philip, Duke of Orleans",
+    gender: "M",
+    father: "Philip VI of France",
+    mother: "Joan the Lame",
+  },
+  {
+    name: "Philip, Duke of Orleans's hypothetical child",
+    gender: "M",
+    father: "Philip, Duke of Orleans",
+    mother: "Blanche of France",
   },
   {
     name: "Bonne of Luxembourg",
@@ -494,6 +629,17 @@
     mother: "Bonne of Luxembourg",
   },
   {
+    name: "Isabella, Countess of Vertus",
+    gender: "F",
+    father: "John II of France",
+    mother: "Bonne of Luxembourg",
+  },
+  {
+    name: "Valentina Visconti",
+    gender: "F",
+    mother: "Isabella, Countess of Vertus",
+  },
+  {
     name: "Louis II of Anjou",
     gender: "M",
     father: "Louis I of Anjou",
@@ -510,9 +656,38 @@
     mother: "Joanna of Bourbon",
   },
   {
+    name: "Louis I, Duke of Orleans",
+    gender: "M",
+    father: "Charles V of France",
+    mother: "Joanna of Bourbon",
+  },
+  {
+    name: "Charles I, Duke of Orleans",
+    gender: "M",
+    father: "Louis I, Duke of Orleans",
+    mother: "Valentina Visconti",
+  },
+  {
+    name: "John, Count of Angouleme",
+    gender: "M",
+    father: "Louis I, Duke of Orleans",
+    mother: "Valentina Visconti",
+  },
+  {
+    name: "Isabeau of Bavaria",
+    gender: "F",
+  },
+  {
     name: "Charles VII of France",
     gender: "M",
     father: "Charles VI of France",
+    mother: "Isabeau of Bavaria",
+  },
+  {
+    name: "Joan of France, Duchess of Brittany",
+    gender: "F",
+    father: "Charles VI of France",
+    mother: "Isabeau of Bavaria",
   },
   {
     name: "Louis XI",
@@ -533,6 +708,96 @@
     mother: "Bonne of Luxembourg",
   },
   {
+    name: "John the Fearless",
+    gender: "M",
+    father: "Phillip the Bold",
+    mother: "Margaret III of Flanders",
+  },
+  {
+    name: "Mary of Burgundy, Duchess of Savoy",
+    gender: "F",
+    father: "Phillip the Bold",
+    mother: "Margaret III of Flanders",
+  },
+  {
+    name: "Louis, Duke of Savoy",
+    gender: "M",
+    mother: "Mary of Burgundy, Duchess of Savoy",
+  },
+  {
+    name: "Philip II of Savoy",
+    gender: "M",
+    father: "Louis, Duke of Savoy",
+    mother: "Anne of Cyprus",
+  },
+  {
+    name: "Charlotte of Savoy",
+    gender: "F",
+    father: "Louis, Duke of Savoy",
+    mother: "Anne of Cyprus",
+  },
+  {
+    name: "Joan of France, Duchess of Berry",
+    gender: "F",
+    father: "Louis XI",
+    mother: "Charlotte of Savoy",
+  },
+  {
+    name: "Margaret of Bavaria",
+    gender: "F",
+  },
+  {
+    name: "Phillip the Good",
+    gender: "M",
+    father: "John the Fearless",
+    mother: "Margaret of Bavaria",
+  },
+  {
+    name: "Mary of Burgundy, Duchess of Cleves",
+    gender: "F",
+    father: "John the Fearless",
+    mother: "Margaret of Bavaria",
+  },
+  {
+    name: "Agnes of Burgundy, Duchess of Bourbon",
+    gender: "F",
+    father: "John the Fearless",
+    mother: "Margaret of Bavaria",
+  },
+  {
+    name: "Margaret of Bourbon",
+    gender: "F",
+    father: "Charles I, Duke of Bourbon",
+    mother: "Agnes of Burgundy, Duchess of Bourbon",
+  },
+  {
+    name: "Louise of Savoy",
+    gender: "F",
+    father: "Philip II of Savoy",
+    mother: "Margaret of Bourbon",
+  },
+  {
+    name: "Adolph I",
+    gender: "M",
+  },
+  {
+    name: "Marie of Cleves",
+    gender: "F",
+    father: "Adolph I",
+    mother: "Mary of Burgundy, Duchess of Cleves",
+  },
+  {
+    name: "Catherine of Cleves",
+    gender: "F",
+    father: "Adolph I",
+    mother: "Mary of Burgundy, Duchess of Cleves",
+  },
+  {
+    name: "Mary of Guelders",
+    gender: "F",
+    mother: "Catherine of Cleves",
+  },
+  {
     name: "Joan of Valois",
     gender: "F",
     father: "John II of France",
@@ -545,14 +810,130 @@
     mother: "Joan of Valois",
   },
   {
-    name: "John the Fearless",
-    gender: "M",
-    father: "Phillip the Bold",
+    name: "Joan of Navarre, Queen of England",
+    gender: "F",
+    father: "Charles II of Navarre",
+    mother: "Joan of Valois",
   },
   {
-    name: "Phillip the Good",
+    name: "Henry IV of England's hypothetical child",
     gender: "M",
-    father: "John the Fearless",
+    father: "Henry IV of England",
+    mother: "Joan of Navarre, Queen of England",
+  },
+  {
+    name: "John V of Brittany",
+    gender: "M",
+    mother: "Joan of Navarre, Queen of England",
+  },
+  {
+    name: "Blanche I of Navarre",
+    gender: "F",
+    father: "Charles III of Navarre",
+    mother: "Eleanor of Castile, Queen of Navarre",
+  },
+  {
+    name: "Louis XII",
+    gender: "M",
+    father: "Charles I, Duke of Orleans",
+    mother: "Marie of Cleves",
+  },
+  {
+    name: "Francis I, Duke of Brittany",
+    gender: "M",
+    father: "John V of Brittany",
+    mother: "Joan of France, Duchess of Brittany",
+  },
+  {
+    name: "James I of Scotland",
+    gender: "M",
+  },
+  {
+    name: "James II of Scotland",
+    gender: "M",
+    father: "James I of Scotland",
+    mother: "Joan Beaufort",
+  },
+  {
+    name: "James III of Scotland",
+    gender: "M",
+    father: "James II of Scotland",
+    mother: "Mary of Guelders",
+  },
+  {
+    name: "James IV of Scotland",
+    gender: "M",
+    father: "James III of Scotland",
+  },
+  {
+    name: "James V",
+    gender: "M",
+    father: "James IV of Scotland",
+    mother: "Margaret Tudor",
+  },
+  {
+    name: "Mary, Queen of Scots",
+    gender: "F",
+    father: "James V",
+    // mother: "Mary of Guise",
+  },
+  {
+    name: "Henry Stuart, Lord Darnley",
+    gender: "M",
+    // father: "Matthew Stewart",
+    mother: "Margaret Douglas",
+  },
+  {
+    name: "James VI",
+    gender: "M",
+    father: "Henry Stuart, Lord Darnley",
+    mother: "Mary, Queen of Scots",
+  },
+  {
+    name: "Isabella of Scotland",
+    gender: "F",
+    father: "James I of Scotland",
+    mother: "Joan Beaufort",
+  },
+  {
+    name: "Margaret of Brittany",
+    gender: "F",
+    father: "Francis I, Duke of Brittany",
+    mother: "Isabella of Scotland",
+  },
+  {
+    name: "Marguerite de Rohan",
+    gender: "F",
+    mother: "Margaret of Brittany"
+  },
+  {
+    name: "Charles, Count of Angouleme",
+    gender: "M",
+    father: "John, Count of Angouleme",
+    mother: "Marguerite de Rohan",
+  },
+  {
+    name: "Francis I of France",
+    gender: "M",
+    father: "Charles, Count of Angouleme",
+    mother: "Louise of Savoy",
+  },
+  {
+    name: "Anne of Brittany",
+    gender: "F",
+    mother: "Margaret of Brittany",
+  },
+  {
+    name: "Claude of France",
+    gender: "F",
+    father: "Louis XII",
+    mother: "Anne of Brittany",
+  },
+  {
+    name: "Henry II of France",
+    gender: "M",
+    father: "Francis I of France",
+    mother: "Claude of France",
   },
   {
     name: "Charles the Bold",
@@ -577,6 +958,12 @@
     gender: "M",
     father: "Ferdinand I of Aragon",
     mother: "Eleanor of Alburquerque"
+  },
+  {
+    name: "Charles, Prince of Viana",
+    gender: "M",
+    father: "John II of Aragon",
+    mother: "Blanche I of Navarre",
   },
   {
     name: "Alonso Enriquez",
@@ -862,6 +1249,46 @@
     mother: "Maria of Austria",
   },
   {
+    name: "Elisabeth of Austria",
+    gender: "F",
+    father: "Maximilian II",
+    mother: "Maria of Austria",
+  },
+  {
+    name: "Catherine de' Medici",
+    gender: "F",
+  },
+  {
+    name: "Charles IX of France",
+    gender: "M",
+    father: "Henry II of France",
+    mother: "Catherine de' Medici"
+  },
+  {
+    name: "Francis II of France",
+    gender: "M",
+    father: "Henry II of France",
+    mother: "Catherine de' Medici"
+  },
+  {
+    name: "Francis II of France's hypothetical child",
+    gender: "M",
+    father: "Francis II of France",
+    mother: "Mary, Queen of Scots"
+  },
+  {
+    name: "Elisabeth of Valois",
+    gender: "F",
+    father: "Henry II of France",
+    mother: "Catherine de' Medici"
+  },
+  {
+    name: "Marie Elisabeth of France",
+    gender: "F",
+    father: "Charles IX of France",
+    mother: "Elisabeth of Austria",
+  },
+  {
     name: "Phillip III",
     gender: "M",
     father: "Phillip II",
@@ -978,6 +1405,18 @@
     mother: "Maria Anna of Spain",
   },
   {
+    name: "Eleonore of Austria",
+    gender: "F",
+    father: "Ferdinand III",
+    // mother: "Maria Eleonora Gonzaga",
+  },
+  {
+    name: "Leopold, Duke of Lorraine",
+    gender: "M",
+    // father: "Charles V, Duke of Lorraine",
+    mother: "Eleonore of Austria",
+  },
+  {
     name: "Henry IV of France",
     gender: "M",
   },
@@ -1003,7 +1442,7 @@
     name: "Catalina Micaela",
     gender: "F",
     father: "Phillip II",
-    // mother: "Elisabeth of Valois",
+    mother: "Elisabeth of Valois",
   },
   {
     name: "Victor Amadeus I",
@@ -1120,6 +1559,12 @@
     mother: "Henrietta of England",
   },
   {
+    name: "Elisabeth Charlotte d'Orleans",
+    gender: "F",
+    father: "Philippe I",
+    // mother: "Elisabeth Charlotte of the Palatinate",
+  },
+  {
     name: "Marie Louise of Orleans's hypothetical children",
     gender: "F",
     father: "Charles II",
@@ -1188,13 +1633,26 @@
     mother: "Eleonore of Neuberg",
   },
   {
+    name: "Francis I HRE",
+    gender: "M",
+    father: "Leopold, Duke of Lorraine",
+    mother: "Elisabeth Charlotte d'Orleans",
+  },
+  {
     name: "HRE Maria Theresa",
     gender: "F",
     father: "Charles VI",
   },
   {
+    name: "Leopold II HRE",
+    gender: "M",
+    father: "Francis I HRE",
+    mother: "HRE Maria Theresa",
+  },
+  {
     name: "Maria Carolina of Austria",
     gender: "F",
+    father: "Francis I HRE",
     mother: "HRE Maria Theresa",
   },
   {
@@ -1397,6 +1855,18 @@
     mother: "Maria Amalia of Saxony",
   },
   {
+    name: "Maria Luisa of Spain",
+    gender: "F",
+    father: "Charles III",
+    mother: "Maria Amalia of Saxony",
+  },
+  {
+    name: "Francis II HRE",
+    gender: "M",
+    father: "Leopold II HRE",
+    mother: "Maria Luisa of Spain",
+  },
+  {
     name: "Francis I of the Two Sicilies",
     gender: "M",
     father: "Ferdinand I of the Two Sicilies",
@@ -1407,6 +1877,18 @@
     gender: "F",
     father: "Ferdinand I of the Two Sicilies",
     mother: "Maria Carolina of Austria",
+  },
+  {
+    name: "Maria Theresa of Naples and Sicily",
+    gender: "F",
+    father: "Ferdinand I of the Two Sicilies",
+    mother: "Maria Carolina of Austria",
+  },
+  {
+    name: "Ferdinand I of Austria",
+    gender: "M",
+    father: "Francis II HRE",
+    mother: "Maria Theresa of Naples and Sicily",
   },
   {
     name: "Prince Antoine",
