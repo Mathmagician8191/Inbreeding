@@ -1,11 +1,142 @@
 [
   {
+    name: "Henry II of England",
+    gender: "M",
+  },
+  {
+    name: "John, King of England",
+    gender: "M",
+    father: "Henry II of England",
+  },
+  {
+    name: "Eleanor of England, Queen of Castile",
+    gender: "F",
+    father: "Henry II of England",
+  },
+  {
     name: "Henry III",
     gender: "M",
+    father: "John, King of England",
+  },
+  {
+    name: "Sancho III of Pamplona",
+    gender: "M",
+  },
+  {
+    name: "Ferdinand I of Leon",
+    gender: "M",
+    father: "Sancho III of Pamplona",
+  },
+  {
+    name: "Alfonso VI of Leon and Castile",
+    gender: "M",
+    father: "Ferdinand I of Leon",
+  },
+  {
+    name: "Urraca of Leon and Castile",
+    gender: "F",
+    father: "Alfonso VI of Leon and Castile",
+  },
+  {
+    name: "Alfonso VII of Leon and Castile",
+    gender: "M",
+    mother: "Urraca of Leon and Castile",
+  },
+  {
+    name: "Berengaria of Barcelona",
+    gender: "F",
+  },
+  {
+    name: "Sancho III of Castile",
+    gender: "M",
+    father: "Alfonso VII of Leon and Castile",
+    mother: "Berengaria of Barcelona",
+  },
+  {
+    name: "Alfonso VIII of Castile",
+    gender: "M",
+    father: "Sancho III of Castile",
+  },
+  {
+    name: "Urraca of Castile",
+    gender: "F",
+    father: "Alfonso VIII of Castile",
+    mother: "Eleanor of England, Queen of Castile"
+  },
+  {
+    name: "Berengaria of Castile",
+    gender: "F",
+    father: "Alfonso VIII of Castile",
+    mother: "Eleanor of England, Queen of Castile"
+  },
+  {
+    name: "Blanche of Castile",
+    gender: "F",
+    father: "Alfonso VIII of Castile",
+    mother: "Eleanor of England, Queen of Castile"
+  },
+  {
+    name: "Ferdinand II of Leon",
+    gender: "M",
+    father: "Alfonso VII of Leon and Castile",
+    mother: "Berengaria of Barcelona",
+  },
+  {
+    name: "Sancha of Castile, Queen of Aragon",
+    gender: "F",
+    father: "Alfonso VII of Leon and Castile",
+  },
+  {
+    name: "Ramiro I of Aragon",
+    gender: "M",
+    father: "Sancho III of Pamplona",
+  },
+  {
+    name: "Sancho Ramirez",
+    gender: "M",
+    father: "Ramiro I of Aragon",
+  },
+  {
+    name: "Ramiro II of Aragon",
+    gender: "M",
+    father: "Sancho Ramirez",
+  },
+  {
+    name: "Petronilla, Queen of Aragon",
+    gender: "F",
+    father: "Ramiro II of Aragon",
+  },
+  {
+    name: "Alfonso II of Aragon",
+    gender: "M",
+    mother: "Petronilla, Queen of Aragon",
+  },
+  {
+    name: "Alfonso II of Provence",
+    gender: "M",
+    father: "Alfonso II of Aragon",
+    mother: "Sancha of Castile, Queen of Aragon"
+  },
+  {
+    name: "Ramon Berenguer V",
+    gender: "M",
+    father: "Alfonso II of Provence"
+  },
+  {
+    name: "Beatrice of Savoy",
+    gender: "F",
   },
   {
     name: "Eleanor of Provence",
     gender: "F",
+    father: "Ramon Berenguer V",
+    mother: "Beatrice of Savoy",
+  },
+  {
+    name: "Beatrice of Provence",
+    gender: "F",
+    father: "Ramon Berenguer V",
+    mother: "Beatrice of Savoy",
   },
   {
     name: "Edward I",
@@ -36,12 +167,26 @@
     mother: "Eleanor of Castile",
   },
   {
+    name: "Louis VIII",
+    gender: "M",
+  },
+  {
     name: "Louis IX",
     gender: "M",
+    father: "Louis VIII",
+    mother: "Blanche of Castile",
+  },
+  {
+    name: "Charles I of Anjou",
+    gender: "M",
+    father: "Louis VIII",
+    mother: "Blanche of Castile",
   },
   {
     name: "Margaret of Provence",
     gender: "F",
+    father: "Ramon Berenguer V",
+    mother: "Beatrice of Savoy",
   },
   {
     name: "Philip III of France",
@@ -265,10 +410,30 @@
     // mother: "Blanche of Artois",
   },
   {
+    name: "Maud Chaworth",
+    gender: "F",
+  },
+  {
     name: "Henry of Grosmont",
     gender: "M",
     father: "Henry of Lancaster",
-    // mother: "Maud Chaworth",
+    mother: "Maud Chaworth",
+  },
+  {
+    name: "Eleanor of Lancaster",
+    gender: "F",
+    father: "Henry of Lancaster",
+    mother: "Maud Chaworth",
+  },
+  {
+    name: "Joan Fitzalan",
+    gender: "F",
+    mother: "Eleanor of Lancaster",
+  },
+  {
+    name: "Mary de Bohun",
+    gender: "F",
+    mother: "Joan Fitzalan",
   },
   {
     name: "Blanche of Lancaster",
@@ -309,6 +474,12 @@
     gender: "M",
     father: "John of Gaunt",
     mother: "Blanche of Lancaster",
+  },
+  {
+    name: "Henry V of England",
+    gender: "M",
+    father: "Henry IV of England",
+    mother: "Mary de Bohun",
   },
   {
     name: "Richard of Conisburgh",
@@ -416,8 +587,162 @@
     mother: "Frances Brandon",
   },
   {
+    name: "Charles II of Naples",
+    gender: "M",
+    father: "Charles I of Anjou",
+    mother: "Beatrice of Provence",
+  },
+  {
+    name: "Mary of Hungary, Queen of Naples",
+    gender: "F",
+  },
+  {
+    name: "Eleanor of Anjou",
+    gender: "F",
+    father: "Charles II of Naples",
+    mother: "Mary of Hungary, Queen of Naples",
+  },
+  {
+    name: "Blanche of Anjou",
+    gender: "F",
+    father: "Charles II of Naples",
+    mother: "Mary of Hungary, Queen of Naples",
+  },
+  {
+    name: "Margaret, Countess of Anjou",
+    gender: "F",
+    father: "Charles II of Naples",
+    mother: "Mary of Hungary, Queen of Naples",
+  },
+  {
+    name: "Peter II of Aragon",
+    gender: "M",
+    father: "Alfonso II of Aragon",
+    mother: "Sancha of Castile, Queen of Aragon",
+  },
+  {
+    name: "James I of Aragon",
+    gender: "M",
+    father: "Peter II of Aragon",
+  },
+  {
+    name: "Violant of Hungary",
+    gender: "F",
+  },
+  {
+    name: "Peter III of Aragon",
+    gender: "M",
+    father: "James I of Aragon",
+    mother: "Violant of Hungary",
+  },
+  {
+    name: "Violant of Aragon",
+    gender: "F",
+    father: "James I of Aragon",
+    mother: "Violant of Hungary",
+  },
+  {
+    name: "Constance II of Sicily",
+    gender: "F",
+  },
+  {
+    name: "James II of Aragon",
+    gender: "M",
+    father: "Peter III of Aragon",
+    mother: "Constance II of Sicily",
+  },
+  {
+    name: "Frederick III of Sicily",
+    gender: "M",
+    father: "Peter III of Aragon",
+    mother: "Constance II of Sicily",
+  },
+  {
+    name: "Isabel of Aragon, Queen of Portugal",
+    gender: "F",
+    father: "Peter III of Aragon",
+    mother: "Constance II of Sicily",
+  },
+  {
+    name: "Alfonso IV of Aragon",
+    gender: "M",
+    father: "James II of Aragon",
+    mother: "Blanche of Anjou",
+  },
+  {
+    name: "Peter IV of Aragon",
+    gender: "M",
+    father: "Alfonso IV of Aragon",
+  },
+  {
+    name: "Afonso I of Portugal",
+    gender: "M",
+  },
+  {
+    name: "Matilda of Savoy",
+    gender: "F",
+  },
+  {
+    name: "Sancho I of Portugal",
+    gender: "M",
+    father: "Afonso I of Portugal",
+    mother: "Matilda of Savoy",
+  },
+  {
+    name: "Urraca of Portugal",
+    gender: "F",
+    father: "Afonso I of Portugal",
+    mother: "Matilda of Savoy",
+  },
+  {
+    name: "Alfonso IX of Leon",
+    gender: "M",
+    father: "Ferdinand II of Leon",
+    mother: "Urraca of Portugal",
+  },
+  {
+    name: "Ferdinand III of Castile",
+    gender: "M",
+    father: "Alfonso IX of Leon",
+    mother: "Berengaria of Castile",
+  },
+  {
+    name: "Alfonso X of Castile",
+    gender: "M",
+    father: "Ferdinand III of Castile",
+  },
+  {
+    name: "Afonso II of Portugal",
+    gender: "M",
+    father: "Sancho I of Portugal",
+  },
+  {
+    name: "Afonso III of Portugal",
+    gender: "M",
+    father: "Afonso II of Portugal",
+    mother: "Urraca of Castile",
+  },
+  {
+    name: "Denis of Portugal",
+    gender: "M",
+    father: "Afonso III of Portugal",
+  },
+  {
+    name: "Afonso IV of Portugal",
+    gender: "M",
+    father: "Denis of Portugal",
+    mother: "Isabel of Aragon, Queen of Portugal",
+  },
+  {
+    name: "Constance of Portugal",
+    gender: "F",
+    father: "Denis of Portugal",
+    mother: "Isabel of Aragon, Queen of Portugal",
+  },
+  {
     name: "Peter I of Portugal",
     gender: "M",
+    father: "Afonso IV of Portugal",
   },
   {
     name: "John I of Portugal",
@@ -454,8 +779,32 @@
     father: "John I of Portugal",
   },
   {
+    name: "Peter II of Sicily",
+    gender: "M",
+    father: "Frederick III of Sicily",
+    mother: "Eleanor of Anjou",
+  },
+  {
+    name: "Eleanor of Sicily",
+    gender: "F",
+    father: "Peter II of Sicily",
+  },
+  {
+    name: "Sancho IV, King of Castile",
+    gender: "M",
+    father: "Alfonso X of Castile",
+    mother: "Violant of Aragon",
+  },
+  {
+    name: "Ferdinand IV of Castile",
+    gender: "M",
+    father: "Sancho IV, King of Castile",
+  },
+  {
     name: "Alfonso XI of Castile",
     gender: "M",
+    father: "Ferdinand IV of Castile",
+    mother: "Constance of Portugal",
   },
   {
     name: "Eleanor de Guzman",
@@ -498,6 +847,8 @@
   {
     name: "Eleanor of Aragon, Queen of Castile",
     gender: "F",
+    father: "Peter IV of Aragon",
+    mother: "Eleanor of Sicily",
   },
   {
     name: "Ferdinand I of Aragon",
@@ -560,6 +911,7 @@
     name: "Philip VI of France",
     gender: "M",
     father: "Charles, Count of Valois",
+    mother: "Margaret, Countess of Anjou",
   },
   {
     name: "Isabella of Valois",
@@ -690,6 +1042,18 @@
     mother: "Isabeau of Bavaria",
   },
   {
+    name: "Catherine of Valois",
+    gender: "F",
+    father: "Charles VI of France",
+    mother: "Isabeau of Bavaria",
+  },
+  {
+    name: "Henry VI of England",
+    gender: "M",
+    father: "Henry V of England",
+    mother: "Catherine of Valois",
+  },
+  {
     name: "Louis XI",
     gender: "M",
     father: "Charles VII of France",
@@ -814,12 +1178,6 @@
     gender: "F",
     father: "Charles II of Navarre",
     mother: "Joan of Valois",
-  },
-  {
-    name: "Henry IV of England's hypothetical child",
-    gender: "M",
-    father: "Henry IV of England",
-    mother: "Joan of Navarre, Queen of England",
   },
   {
     name: "John V of Brittany",

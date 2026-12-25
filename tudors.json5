@@ -134,9 +134,25 @@
     mother: "Maud Chaworth",
   },
   {
+    name: "Richard Fitzalan III",
+    gender: "M",
+  },
+  {
     name: "Richard Fitzalan IV",
     gender: "M",
+    father: "Richard Fitzalan III",
     mother: "Eleanor of Lancaster",
+  },
+  {
+    name: "Joan Fitzalan",
+    gender: "F",
+    father: "Richard Fitzalan III",
+    mother: "Eleanor of Lancaster",
+  },
+  {
+    name: "Mary de Bohun",
+    gender: "F",
+    mother: "Joan Fitzalan",
   },
   {
     name: "Joan de Beauchamp",
@@ -202,6 +218,12 @@
     gender: "M",
     father: "John of Gaunt",
     mother: "Blanche of Lancaster",
+  },
+  {
+    name: "Henry V of England",
+    gender: "M",
+    father: "Henry IV of England",
+    mother: "Mary de Bohun",
   },
   {
     name: "Richard of Conisburgh",
